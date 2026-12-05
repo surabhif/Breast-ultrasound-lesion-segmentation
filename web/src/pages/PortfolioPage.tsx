@@ -51,6 +51,13 @@ const PROJECTS: ProjectCard[] = [
     repoUrl: 'https://github.com/surabhif/Pathology-report-explainer',
     liveUrl: 'https://pathology-report-explainer.vercel.app',
   },
+  {
+    title: "Women's-Cancer Virtual Treatment Explorer",
+    blurb:
+      "Interactive research demo of Google DeepMind's CellGemma model predicting how gene activity shifts in women's-cancer cell lines (Tahoe-100M) after treatment with common drugs. Research on cell lines, not for clinical use.",
+    repoUrl: 'https://github.com/surabhif/Womens-cancer-treatment-explorer',
+    liveUrl: 'https://surabhif.github.io/Womens-cancer-treatment-explorer/',
+  },
 ]
 
 export default function PortfolioPage() {
@@ -62,7 +69,7 @@ export default function PortfolioPage() {
           <SurabhiNameLink /> · oncology AI research demos
         </h1>
         <p>
-          High-school senior, Georgia. Three related research demos. Each is educational. Each is{' '}
+          High-school senior, Georgia. Four related research demos. Each is educational. Each is{' '}
           <strong>not for clinical use</strong>. Draft personal note:{' '}
           <Link to="/why">Why I built this</Link>.
         </p>
